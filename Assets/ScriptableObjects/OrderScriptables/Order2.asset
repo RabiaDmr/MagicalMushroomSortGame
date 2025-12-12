@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f0628b3d22604214a697ede5eb3c26e, type: 3}
+  m_Name: Order2
+  m_EditorClassIdentifier: 
+  orderPlant: {fileID: 11400000, guid: 1a2dae1e8e81040529a4bebcc3a629ca, type: 2}
+  frameSprite: {fileID: 21300000, guid: bf2a55afd7c5b42929c771a6d835fdaa, type: 3}
+  potionSprite: {fileID: 21300000, guid: 1e4f674a9a0f144bd98bdf010f3877f2, type: 3}

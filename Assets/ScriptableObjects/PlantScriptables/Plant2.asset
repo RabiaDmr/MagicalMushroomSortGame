@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18ffe37dad9334cb394e82cc36b579e1, type: 3}
+  m_Name: Plant2
+  m_EditorClassIdentifier: 
+  plantName: Plant2
+  plantSprite: {fileID: 21300000, guid: 0ff4ebca1a79f4b11809d33e5006b8fd, type: 3}
+  deactivePlantSprite: {fileID: 21300000, guid: dcae462d5f6d7424694085ccde0504d5, type: 3}
+  plantID: 2

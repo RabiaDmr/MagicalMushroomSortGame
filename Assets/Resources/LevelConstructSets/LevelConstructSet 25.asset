@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dadf34b8044894d789eb4296dafb5dab, type: 3}
+  m_Name: LevelConstructSet 25
+  m_EditorClassIdentifier: 
+  plantInitScaleX: 1.6
+  plantScaleOffset: 0.34
+  circleData:
+    circleCount: 4
+    rayCount: 9
+    gridSize: 1.84
+    firstCircleRatio: 0.125
+  levelOrders:
+  - {fileID: 11400000, guid: 106fac2b6e83e47c594f1ad20d24f593, type: 2}
+  - {fileID: 11400000, guid: 106fac2b6e83e47c594f1ad20d24f593, type: 2}
+  - {fileID: 11400000, guid: c394b934fd4e545229786c6ad08ba74d, type: 2}
+  - {fileID: 11400000, guid: c394b934fd4e545229786c6ad08ba74d, type: 2}
+  - {fileID: 11400000, guid: f9643a155f22446f3abc8c819f496287, type: 2}
+  - {fileID: 11400000, guid: f9643a155f22446f3abc8c819f496287, type: 2}
+  - {fileID: 11400000, guid: 2eaba622d2b6940269330f2a723f53ba, type: 2}
+  - {fileID: 11400000, guid: 2eaba622d2b6940269330f2a723f53ba, type: 2}
+  - {fileID: 11400000, guid: f18744fbab1014f978cdc4bbd0fb7d85, type: 2}
+  - {fileID: 11400000, guid: f18744fbab1014f978cdc4bbd0fb7d85, type: 2}
+  - {fileID: 11400000, guid: f18744fbab1014f978cdc4bbd0fb7d85, type: 2}
+  - {fileID: 11400000, guid: f18744fbab1014f978cdc4bbd0fb7d85, type: 2}
+  wallObstacleDatas: []
+  ivyObsacleDatas:
+  - feature: {fileID: 11400000, guid: 3c3b439c5d9ff4bdcbdb2fd12b01cd75, type: 2}
+    rayIndex: 3
+    circleIndex: 2
+  - feature: {fileID: 11400000, guid: 3c3b439c5d9ff4bdcbdb2fd12b01cd75, type: 2}
+    rayIndex: 6
+    circleIndex: 2
+  - feature: {fileID: 11400000, guid: 3c3b439c5d9ff4bdcbdb2fd12b01cd75, type: 2}
+    rayIndex: 2
+    circleIndex: 2
+  - feature: {fileID: 11400000, guid: 3c3b439c5d9ff4bdcbdb2fd12b01cd75, type: 2}
+    rayIndex: 0
+    circleIndex: 2

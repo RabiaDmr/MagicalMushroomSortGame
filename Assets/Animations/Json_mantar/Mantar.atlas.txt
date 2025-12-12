@@ -1,0 +1,12 @@
+Mantar.png
+size:244,108
+format:RGBA4444
+filter:Linear,Linear
+pma:true
+scale:0.5
+mantar
+bounds:1,2,105,118
+rotate:90
+mantar_arka
+bounds:120,1,106,121
+rotate:90
